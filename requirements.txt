@@ -1,0 +1,6 @@
+flask
+pdfplumber
+anthropic
+reportlab
+pillow
+requests

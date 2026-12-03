@@ -1,5 +1,5 @@
 # Invoice processing: PDF to decision (PS-1)
-Video Demo https://www.loom.com/share/823cfa6d8eee4ab0966a644b52eb54d9
+Video Demo: https://www.loom.com/share/823cfa6d8eee4ab0966a644b52eb54d9
 ## Run
     pip install -r requirements.txt
     python gen_samples.py        # regenerates sample PDFs (already included)
